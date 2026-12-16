@@ -40,14 +40,14 @@ public class CategoriaController {
         if (categoriaDTO == null) {
             return null;
         }
-        return new Categoria(categoriaDTO.id(), categoriaDTO.nome(), toEntity(categoriaDTO.categoriaPai()));
+        return new Categoria(categoriaDTO.nome(), toEntity(categoriaDTO.categoriaPai()));
     }
 
     private static CategoriaDTO toDto(Categoria categoria) {
         if (categoria == null) {
             return null;
         }
-        return new CategoriaDTO(categoria.getId(), categoria.getNome(), toDto(categoria.getCategoriaPai()));
+        return new CategoriaDTO(categoria.getNome(), toDto(categoria.getCategoriaPai()));
     }
 
     private static List<CategoriaDTO> toDto(List<Categoria> categorias) {
