@@ -7,4 +7,7 @@ public record CategoriaRootDTO(
         String nome,
         List<CategoriaRootDTO> subcategorias
 ) {
+    public CategoriaRootDTO {
+        subcategorias = subcategorias == null ? List.of() : List.copyOf(subcategorias);
+    }
 }
