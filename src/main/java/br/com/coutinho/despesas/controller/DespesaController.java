@@ -1,8 +1,6 @@
 package br.com.coutinho.despesas.controller;
 
-import br.com.coutinho.despesas.dto.DespesaDTO;
 import br.com.coutinho.despesas.dto.ResumoDespesaDTO;
-import br.com.coutinho.despesas.entity.Categoria;
 import br.com.coutinho.despesas.entity.Despesa;
 import br.com.coutinho.despesas.repository.DespesaRepository;
 import org.springframework.web.bind.annotation.*;
